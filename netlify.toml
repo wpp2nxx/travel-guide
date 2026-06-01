@@ -1,0 +1,10 @@
+[functions]
+  node_bundler = "esbuild"
+
+[functions."api"]
+  external_node_modules = ["@supabase/supabase-js", "jsonwebtoken"]
+
+[[redirects]]
+  from = "/api/*"
+  to = "/.netlify/functions/api/:splat"
+  status = 200

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Supabase 建表工具</title>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<style>
+body{font-family:system-ui,sans-serif;max-width:640px;margin:60px auto;padding:20px;background:#f8f9fa}
+h1{color:#1a1a2e}
+.card{background:#fff;border-radius:12px;padding:24px;box-shadow:0 2px 12px rgba(0,0,0,.08);margin-bottom:16px}
+button{background:#165DFF;color:#fff;border:none;padding:12px 28px;border-radius:8px;font-size:16px;cursor:pointer;font-weight:600}
+button:hover{opacity:.9}
+button:disabled{opacity:.5;cursor:not-allowed}
+.log{background:#1e1e2e;color:#a8e6a1;border-radius:8px;padding:16px;font-family:monospace;font-size:13px;max-height:300px;overflow-y:auto;white-space:pre-wrap}
+.error{color:#ff6b6b}
+.success{color:#51cf66}
+</style>
+</head>
+<body>
+<h1>🗄️ Supabase 建表工具</h1>
+
+<div class="card">
+  <p>点击按钮在 <code>xexrzwiqkxiakdctdjoq.supabase.co</code> 上创建 4 张表</p>
+  <button id="runBtn" onclick="createTables()">🚀 一键建表</button>
+  <span id="status"></span>
+</div>
+
+<div class="log" id="log">等待操作...</div>
+
+<script>
+const SUPABASE_URL = 'https://xexrzwiqkxiakdctdjoq.supabase.co';
+const SERVICE_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InhleHJ6d2lxa3hpYWtkY3Rkam9xIiwicm9sZSI6InNlcnZpY2Vfcm9sZSIsImlhdCI6MTc4MDEzOTk4NywiZXhwIjoyMDk1NzE1OTg3fQ.gz5mXvcLxEygvF2PsSBDq6JbmOIR05jKKJQ2ewsv3pI';
+
+const supabase = window.supabase.createClient(SUPABASE_URL, SERVICE_KEY);
+
+function log(msg, cls) {
+  const el = document.getElementById('log');
+  el.innerHTML += `<span class="${cls||''}">${msg}</span>\n`;
+  el.scrollTop = el.scrollHeight;
+}
+
+async function createTables() {
+  const btn = document.getElementById('runBtn');
+  btn.disabled = true;
+  document.getElementById('log').innerHTML = '';
+
+  const tables = [
+    { name: 'users', sql: 'CREATE TABLE IF NOT EXISTS users (id SERIAL PRIMARY KEY, email VARCHAR(255) UNIQUE NOT NULL, password VARCHAR(255) NOT NULL, nickname VARCHAR(50) NOT NULL, avatar VARCHAR(10) DEFAULT \'🧑\', created_at TIMESTAMPTZ DEFAULT NOW())' },
+    { name: 'favorites', sql: 'CREATE TABLE IF NOT EXISTS favorites (id SERIAL PRIMARY KEY, user_id INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE, city_name VARCHAR(100) NOT NULL, country VARCHAR(100) NOT NULL, city_slug VARCHAR(100) NOT NULL, city_icon VARCHAR(10) DEFAULT \'🏙️\', created_at TIMESTAMPTZ DEFAULT NOW(), UNIQUE(user_id, city_slug))' },
+    { name: 'messages', sql: 'CREATE TABLE IF NOT EXISTS messages (id SERIAL PRIMARY KEY, user_id INTEGER REFERENCES users(id) ON DELETE SET NULL, nickname VARCHAR(50) NOT NULL, email VARCHAR(255), location VARCHAR(100), content VARCHAR(500) NOT NULL, created_at TIMESTAMPTZ DEFAULT NOW())' },
+    { name: 'subscribers', sql: 'CREATE TABLE IF NOT EXISTS subscribers (id SERIAL PRIMARY KEY, email VARCHAR(255) UNIQUE NOT NULL, created_at TIMESTAMPTZ DEFAULT NOW())' }
+  ];
+
+  // Try using REST API to create
+  for (const t of tables) {
+    log(`📝 Creating ${t.name}...`);
+    try {
+      const resp = await fetch(`${SUPABASE_URL}/rest/v1/rpc/exec_sql`, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          'apikey': SERVICE_KEY,
+          'Authorization': 'Bearer ' + SERVICE_KEY,
+          'Prefer': 'return=minimal'
+        },
+        body: JSON.stringify({ sql_string: t.sql })
+      });
+      if (resp.ok) {
+        log(`  ✓ ${t.name} created`, 'success');
+      } else {
+        const err = await resp.json();
+        log(`  RPC failed for ${t.name}: ${err.message}`, 'error');
+        
+        // Try direct REST INSERT as test
+        log(`  Testing direct access...`);
+        const test = await fetch(`${SUPABASE_URL}/rest/v1/${t.name}?select=count`, {
+          headers: { 'apikey': SERVICE_KEY, 'Authorization': 'Bearer ' + SERVICE_KEY, 'Prefer': 'count=exact' }
+        });
+        if (test.ok) {
+          log(`  ✓ ${t.name} already accessible!`, 'success');
+        } else {
+          log(`  ✗ ${t.name} not accessible via REST`, 'error');
+        }
+      }
+    } catch(e) {
+      log(`  ✗ Error: ${e.message}`, 'error');
+    }
+  }
+
+  // Final verification
+  log('\n📋 Final verification:');
+  for (const t of tables) {
+    try {
+      const resp = await fetch(`${SUPABASE_URL}/rest/v1/${t.name}?select=count`, {
+        headers: { 'apikey': SERVICE_KEY, 'Authorization': 'Bearer ' + SERVICE_KEY, 'Prefer': 'count=exact' }
+      });
+      if (resp.ok) {
+        log(`  ✓ ${t.name}`, 'success');
+      } else {
+        const err = await resp.json();
+        log(`  ✗ ${t.name}: ${err.message}`, 'error');
+      }
+    } catch(e) {
+      log(`  ✗ ${t.name}: ${e.message}`, 'error');
+    }
+  }
+
+  btn.disabled = false;
+  log('\nDone!');
+}
+</script>
+</body>
+</html>

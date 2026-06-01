@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>延边旅行攻略 - 中国 - 旅途攻略</title>
+    <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="../../styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Noto+Sans+SC:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <style>
+        .guide-itinerary {margin-top:24px}
+        .guide-itinerary-day {background:var(--clr-white,#fff);border-radius:12px;padding:20px;margin-bottom:14px;box-shadow:0 2px 8px rgba(0,0,0,.04);border:1px solid var(--clr-border,#e2e8f0)}
+        [data-theme="dark"] .guide-itinerary-day {background:#1e293b;border-color:#334155}
+        .itinerary-day-header {display:flex;align-items:center;gap:12px;margin-bottom:14px}
+        .itinerary-day-num {background:#165DFF;color:#fff;padding:4px 12px;border-radius:20px;font-weight:700;font-size:.85rem}
+        .itinerary-day-theme {font-weight:800;font-size:1.05rem;color:var(--clr-text,#1a1a2e)}
+        .itinerary-slots {display:flex;flex-direction:column;gap:8px}
+        .itinerary-slot {display:flex;align-items:flex-start;gap:10px;font-size:.92rem;color:var(--clr-text,#334155);line-height:1.7}
+        .itinerary-time {flex-shrink:0;font-weight:600;min-width:72px;color:var(--clr-text-lighter,#64748b)}
+    </style>
+</head>
+<body>
+    <nav class="navbar scrolled" id="navbar">
+        <div class="nav-container">
+            <a href="../../index.html" class="nav-logo"><span class="logo-icon">✈️</span><span class="logo-text">旅途攻略</span></a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="../../index.html" class="nav-link">首页</a></li>
+                <li><a href="../../index.html#regions" class="nav-link active">目的地</a></li>
+                <li><a href="../../index.html#tips" class="nav-link">旅行贴士</a></li>
+                <li><a href="../../my-favorites.html" class="nav-link">我的收藏</a></li>
+            </ul>
+            <button class="theme-toggle" id="themeToggle" aria-label="切换明暗主题" title="切换明暗主题">🌙</button>
+            <button class="hamburger" id="hamburger" aria-label="菜单"><span></span><span></span><span></span></button>
+        </div>
+    </nav>
+    <div class="breadcrumb"><div class="container">
+        <a href="../../index.html">首页</a><span class="breadcrumb-sep">›</span>
+        <a href="../../index.html#regions">东北地区</a><span class="breadcrumb-sep">›</span>
+        <span class="breadcrumb-current">延边</span>
+    </div></div>
+    <section class="country-hero" style="min-height:45vh;background:linear-gradient(135deg,rgba(22,93,255,0.15),rgba(6,182,212,0.1)),linear-gradient(180deg,var(--clr-surface,#f8fafc),var(--clr-white,#fff))">
+        <div class="country-hero-content"><span class="guide-country">🥢 朝鲜族风情</span>
+                    <h2>延边</h2>
+                    <div class="guide-quick-info"><span>⭐ 4.4</span></div></div>
+    </section>
+    <section class="section" style="padding-top:60px;">
+        <div class="container" style="max-width:900px;">
+            <div class="guide-section"><h3>📖 延边概览</h3><p>延边朝鲜族自治州是中国最大的朝鲜族聚居区。在这里，汉语和朝鲜语在街头并行，烤肉店里滋滋作响的五花肉配烧酒是日常，长白山天池的壮美和朝鲜族村落的歌舞一样令人难忘。延边大学对面的网红墙印满了中韩双语招牌，拍照打卡的年轻人络绎不绝。冷面配烤肉——延边的美食哲学就四个字：冰火两重天。</p></div>
+            <div class="guide-section"><h3>🏛️ 必游景点</h3><div class="guide-attractions">
+            <div class="guide-attraction-item">
+                <div class="guide-attraction-num">1</div>
+                <div class="guide-attraction-content"><h4>长白山天池</h4><p>中国最深的湖泊，世界上海拔最高的火山口湖。天池水蓝如宝石，十六座山峰环抱。看到天池全貌需要运气——一年中只有约100天能看清。北坡距延吉约3小时车程。门票¥105+环保车¥85。</p></div>
+            </div>
+            <div class="guide-attraction-item">
+                <div class="guide-attraction-num">2</div>
+                <div class="guide-attraction-content"><h4>延边大学网红墙</h4><p>大学对面一整面墙的商铺招牌，中韩双语密密麻麻排列，非常有视觉冲击力。已成为延吉最火的拍照打卡地，随手一拍就是大片。</p></div>
+            </div>
+            <div class="guide-attraction-item">
+                <div class="guide-attraction-num">3</div>
+                <div class="guide-attraction-content"><h4>朝鲜族民俗园</h4><p>集中展示朝鲜族传统民居、饮食、服饰和歌舞。可以租韩服拍照，体验打糕和泡菜制作。秋千和跷跷板是朝鲜族传统体育项目，可以亲自尝试。</p></div>
+            </div>
+            <div class="guide-attraction-item">
+                <div class="guide-attraction-num">4</div>
+                <div class="guide-attraction-content"><h4>帽儿山国家森林公园</h4><p>距延吉市区仅5公里，因山形似草帽得名。登顶可以俯瞰延吉全城和布尔哈通河。秋天的红叶是长白山之外的另一片绝美秋色。</p></div>
+            </div>
+</div></div>
+            <div class="guide-section"><h3>🍽️ 特色美食</h3>
+<p>① <strong>延边冷面</strong>——中国最好吃的冷面在这里。荞麦面条配冰镇的酸甜牛肉汤，加泡菜、牛肉片、鸡蛋、黄瓜丝和梨片。带冰碴的冷面汤喝一口，夏天瞬间被治愈。服务大楼冷面是延吉的老字号。</p>
+<p>① <strong>延边烤肉</strong>——炭火烤肉是朝鲜族饮食的灵魂。五花肉、牛舌、牛里脊在炭火上烤得滋滋冒油，蘸香油盐和辣酱，用生菜或苏子叶包着吃。配上一杯烧酒，是延边人最幸福的时刻。</p>
+<p>① <strong>参鸡汤</strong>——选用童子鸡，腹中填入糯米、人参、红枣和栗子，长时间炖煮。汤色奶白浓郁，鸡肉酥烂脱骨。朝鲜族认为三伏天喝参鸡汤「以热制热」最补身体。</p>
+</div>
+            <div class="guide-section"><h3>🗺️ 三天行程建议</h3><div class="guide-itinerary">
+                    <div class="guide-itinerary-day">
+                        <div class="itinerary-day-header"><span class="itinerary-day-num">Day 1</span><span class="itinerary-day-theme">延吉初探</span></div>
+                        <div class="itinerary-slots">
+                            <div class="itinerary-slot"><span class="itinerary-time">🌅 上午</span><span>延边大学网红墙打卡</span></div>
+                            <div class="itinerary-slot"><span class="itinerary-time">☀️ 下午</span><span>朝鲜族民俗园</span></div>
+                            <div class="itinerary-slot"><span class="itinerary-time">🌙 晚上</span><span>延边烤肉配烧酒</span></div>
+                        </div>
+                    </div>
+                    <div class="guide-itinerary-day">
+                        <div class="itinerary-day-header"><span class="itinerary-day-num">Day 2</span><span class="itinerary-day-theme">天池之旅</span></div>
+                        <div class="itinerary-slots">
+                            <div class="itinerary-slot"><span class="itinerary-time">🌅 上午</span><span>早起驱车前往长白山北坡</span></div>
+                            <div class="itinerary-slot"><span class="itinerary-time">☀️ 下午</span><span>天池 → 长白瀑布 → 绿渊潭</span></div>
+                            <div class="itinerary-slot"><span class="itinerary-time">🌙 晚上</span><span>返回延吉吃参鸡汤</span></div>
+                        </div>
+                    </div>
+                    <div class="guide-itinerary-day">
+                        <div class="itinerary-day-header"><span class="itinerary-day-num">Day 3</span><span class="itinerary-day-theme">美食收官</span></div>
+                        <div class="itinerary-slots">
+                            <div class="itinerary-slot"><span class="itinerary-time">🌅 上午</span><span>水上市场赶早市（延吉最local的集市）</span></div>
+                            <div class="itinerary-slot"><span class="itinerary-time">☀️ 下午</span><span>帽儿山森林公园登顶</span></div>
+                            <div class="itinerary-slot"><span class="itinerary-time">🌙 晚上</span><span>服务大楼冷面 → 带冰碴的完美收官</span></div>
+                        </div>
+                    </div>
+</div></div>
+            <div class="guide-section" style="text-align:center;padding-top:20px;">
+                <a href="../../index.html#regions" class="btn-primary" style="display:inline-block;padding:14px 40px;border-radius:50px;text-decoration:none;color:white;">← 返回东北地区列表</a>
+            </div>
+        </div>
+    </section>
+    <footer class="footer"><div class="container">
+        <div class="footer-grid">
+            <div class="footer-col"><h4>✈️ 旅途攻略</h4><p>致力于为旅行爱好者提供最全面、最实用的旅行攻略信息。</p></div>
+            <div class="footer-col"><h4>热门目的地</h4><ul><li>北京 · 千年帝都</li><li>上海 · 魔都魅力</li><li>成都 · 天府之国</li><li>西安 · 十三朝古都</li><li>杭州 · 人间天堂</li></ul></div>
+            <div class="footer-col"><h4>关注我们</h4><div class="social-links"><a href="#" class="social-link">📱</a><a href="#" class="social-link">💬</a><a href="#" class="social-link">📕</a><a href="#" class="social-link">🎵</a></div></div>
+        </div>
+        <div class="footer-bottom"><p>&copy; 2026 旅途攻略 Travel Guide. All rights reserved.</p></div>
+    </div></footer>
+    
+    <button class="share-btn" id="shareBtn" title="分享此页">📤</button>
+    <div class="share-popup" id="sharePopup">
+        <h4>📤 分享此页</h4>
+        <div class="share-options">
+            <button class="share-option" id="shareCopy"><span class="share-icon">🔗</span><span class="share-text">复制链接</span></button>
+            <button class="share-option" id="shareWeibo"><span class="share-icon">📢</span><span class="share-text">分享到微博</span></button>
+            <button class="share-option" id="shareWechat"><span class="share-icon">💬</span><span class="share-text">微信分享</span></button>
+        </div>
+    </div>
+
+    <button class="fav-btn" id="favBtn" title="收藏此城市" onclick="toggleFav('延边','中国','yanbian','🥢')">
+        <span class="fav-icon">🤍</span> 收藏
+    </button>
+    <script>
+    (function(){
+        var btn = document.getElementById('favBtn');
+        if (!btn) return;
+        setTimeout(async function(){
+            if (typeof Auth !== 'undefined' && Auth.isLoggedIn()) {
+                try {
+                    var f = await Auth.isFavorited('yanbian');
+                    if (f) {
+                        btn.classList.add('favorited');
+                        btn.querySelector('.fav-icon').textContent = '❤️';
+                        btn.childNodes[btn.childNodes.length-1].textContent = ' 已收藏';
+                    }
+                } catch(e) {}
+            }
+        }, 500);
+    })();
+    async function toggleFav(name, country, slug, icon) {
+        if (typeof Auth === 'undefined') { alert('请先登录'); return; }
+        if (!Auth.isLoggedIn()) { Auth.showLogin(); return; }
+        var btn = document.getElementById('favBtn');
+        btn.disabled = true;
+        try {
+            if (btn.classList.contains('favorited')) {
+                var f = await Auth.isFavorited(slug);
+                if (f) await Auth.removeFavorite(f.id);
+                btn.classList.remove('favorited');
+                btn.querySelector('.fav-icon').textContent = '🤍';
+                btn.childNodes[btn.childNodes.length-1].textContent = ' 收藏';
+            } else {
+                await Auth.addFavorite(name, country, slug, icon);
+                btn.classList.add('favorited');
+                btn.querySelector('.fav-icon').textContent = '❤️';
+                btn.childNodes[btn.childNodes.length-1].textContent = ' 已收藏';
+            }
+        } catch(e) { alert(e.message); }
+        btn.disabled = false;
+    }
+    </script>
+
+    <button class="back-to-top visible" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+    <script>
+        document.getElementById('hamburger').addEventListener('click',function(){this.classList.toggle('active');document.getElementById('navMenu').classList.toggle('active');});
+        window.addEventListener('scroll',function(){document.querySelector('.back-to-top').classList.toggle('visible',window.scrollY>600);});
+    </script>
+    <div class="page-transition-overlay active" id="pageTransitionOverlay"></div>
+    <script>
+        window.addEventListener("DOMContentLoaded",function(){setTimeout(function(){document.getElementById("pageTransitionOverlay").classList.remove("active");},60);});
+        document.addEventListener("click",function(e){
+            var link=e.target.closest("a");if(!link||!link.href)return;
+            var url=new URL(link.href,location.origin);
+            if(url.origin!==location.origin)return;
+            if(url.pathname===location.pathname&&url.hash)return;
+            if(url.pathname===location.pathname&&!url.hash)return;
+            if(link.target==="_blank")return;
+            if(link.hasAttribute("download"))return;
+            if(e.ctrlKey||e.metaKey)return;
+            e.preventDefault();
+            document.getElementById("pageTransitionOverlay").classList.add("active");
+            setTimeout(function(){location.href=link.href;},300);
+        });
+    </script>
+    <script>
+        (function(){
+            var toggle=document.getElementById("themeToggle");
+            function g(){return localStorage.getItem("theme")||"light";}
+            function s(t){document.documentElement.setAttribute("data-theme",t);localStorage.setItem("theme",t);if(toggle)toggle.textContent=t==="dark"?"☀️":"🌙";}
+            s(g());
+            if(toggle)toggle.addEventListener("click",function(){s(g()==="dark"?"light":"dark");});
+        })();
+    </script>
+<script src="../auth.js"></script>
+</body></html>

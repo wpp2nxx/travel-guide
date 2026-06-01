@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>提交成功 - 旅途攻略</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Noto+Sans+SC:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <style>
+        .success-page {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: var(--bg-primary, #f8f9fa);
+            padding: 20px;
+        }
+        .success-card {
+            max-width: 460px;
+            width: 100%;
+            text-align: center;
+            background: var(--card-bg, #fff);
+            border-radius: 20px;
+            padding: 56px 40px;
+            box-shadow: 0 4px 32px rgba(0,0,0,0.06);
+            animation: fadeInUp 0.5s ease;
+        }
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(24px); }
+            to   { opacity: 1; transform: translateY(0); }
+        }
+        .success-icon {
+            font-size: 4.5rem;
+            margin-bottom: 16px;
+            display: block;
+        }
+        .success-card h2 {
+            font-size: 1.7rem;
+            font-weight: 900;
+            margin-bottom: 8px;
+            color: var(--text-primary, #1a1a2e);
+        }
+        .success-card p {
+            color: var(--text-secondary, #6b7280);
+            font-size: 1.02rem;
+            line-height: 1.7;
+            margin-bottom: 28px;
+        }
+        .btn-group {
+            display: flex;
+            gap: 12px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        .btn-back {
+            display: inline-block;
+            padding: 12px 28px;
+            background: linear-gradient(135deg, #3b82f6, #2563eb);
+            color: #fff;
+            border-radius: 10px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1rem;
+            transition: opacity 0.2s, transform 0.15s;
+        }
+        .btn-back:hover { opacity: 0.9; transform: translateY(-1px); }
+        .btn-outline {
+            display: inline-block;
+            padding: 12px 28px;
+            border: 2px solid var(--border-color, #e5e7eb);
+            color: var(--text-primary, #1a1a2e);
+            border-radius: 10px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1rem;
+            transition: border-color 0.2s;
+        }
+        .btn-outline:hover { border-color: #3b82f6; }
+
+        [data-theme="dark"] .success-card {
+            background: #1e1e2e;
+            box-shadow: 0 4px 32px rgba(0,0,0,0.4);
+        }
+    </style>
+</head>
+<body>
+    <div class="success-page">
+        <div class="success-card">
+            <span class="success-icon">🎉</span>
+            <h2>留言已发送！</h2>
+            <p>
+                感谢你的留言，我们会尽快查看并回复。<br>
+                如需紧急联系，可发送邮件至 hello@travelguide.example.com
+            </p>
+            <div class="btn-group">
+                <a href="index.html" class="btn-back">🏠 返回首页</a>
+                <a href="contact.html" class="btn-outline">📝 再写一条</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- 页面过渡 -->
+    <div class="page-transition-overlay active" id="pageTransitionOverlay"></div>
+    <script>
+        window.addEventListener('DOMContentLoaded', function() {
+            setTimeout(function() {
+                var overlay = document.getElementById('pageTransitionOverlay');
+                if (overlay) overlay.classList.remove('active');
+            }, 60);
+        });
+        document.addEventListener('click', function(e) {
+            var link = e.target.closest('a');
+            if (!link || !link.href) return;
+            var url = new URL(link.href, location.origin);
+            if (url.origin !== location.origin) return;
+            if (url.pathname === location.pathname && url.hash) return;
+            if (url.pathname === location.pathname && !url.hash) return;
+            if (link.target === '_blank') return;
+            if (link.hasAttribute('download')) return;
+            if (e.ctrlKey || e.metaKey) return;
+            e.preventDefault();
+            var overlay = document.getElementById('pageTransitionOverlay');
+            if (overlay) overlay.classList.add('active');
+            setTimeout(function() { location.href = link.href; }, 300);
+        });
+    </script>
+
+<script src="auth.js"></script>
+</body>
+</html>

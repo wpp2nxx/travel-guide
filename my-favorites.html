@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>❤️ 我的收藏 - 旅途攻略</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Noto+Sans+SC:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+<style>
+.fav-page{padding-top:100px;min-height:100vh;background:var(--clr-bg,#f8fafc)}
+.fav-container{max-width:900px;margin:0 auto;padding:0 20px 60px}
+.fav-header{text-align:center;margin-bottom:40px}
+.fav-header h1{font-size:2.2rem;font-weight:900;color:var(--clr-text,#1a1a2e);margin-bottom:8px}
+.fav-header p{color:var(--clr-text-lighter,#94a3b8);font-size:1rem}
+.fav-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:20px}
+.fav-card{background:var(--clr-white,#fff);border-radius:14px;padding:20px;box-shadow:0 2px 12px rgba(0,0,0,.06);position:relative;transition:all .25s;display:flex;align-items:center;gap:14px}
+.fav-card:hover{transform:translateY(-3px);box-shadow:0 8px 24px rgba(22,93,255,.12);border-color:rgba(22,93,255,.2)}
+.fav-card-icon{font-size:2.5rem;flex-shrink:0}
+.fav-card-info{flex:1;min-width:0}
+.fav-card-name{font-weight:800;font-size:1.1rem;color:var(--clr-text,#1a1a2e)}
+.fav-card-country{font-size:.82rem;color:var(--clr-text-lighter,#94a3b8);margin-top:2px}
+.fav-card-date{font-size:.78rem;color:var(--clr-text-lighter,#94a3b8);margin-top:4px}
+.fav-card-remove{position:absolute;top:10px;right:12px;background:none;border:none;font-size:1.2rem;cursor:pointer;color:var(--clr-text-lighter,#94a3b8);transition:color .2s;padding:4px}
+.fav-card-remove:hover{color:#ef4444}
+.fav-empty{text-align:center;padding:80px 20px;color:var(--clr-text-lighter,#94a3b8)}
+.fav-empty-icon{font-size:4rem;margin-bottom:16px}
+.fav-empty h2{font-size:1.4rem;font-weight:700;margin-bottom:8px;color:var(--clr-text,#334155)}
+.fav-empty p{font-size:.95rem;margin-bottom:20px}
+.fav-empty a{display:inline-block;background:#165DFF;color:#fff;padding:10px 28px;border-radius:10px;text-decoration:none;font-weight:600;transition:opacity .2s}
+.fav-empty a:hover{opacity:.9}
+.fav-loading{text-align:center;padding:60px;color:var(--clr-text-lighter,#94a3b8)}
+.fav-loading .spinner{display:inline-block;width:32px;height:32px;border:3px solid #e2e8f0;border-top-color:#165DFF;border-radius:50%;animation:spin .7s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+[data-theme="dark"] .fav-page{background:var(--clr-bg,#0f172a)}
+[data-theme="dark"] .fav-card{background:#1e293b;box-shadow:0 2px 12px rgba(0,0,0,.3)}
+[data-theme="dark"] .fav-card:hover{box-shadow:0 8px 24px rgba(91,155,255,.15)}
+.navbar{position:fixed;top:0;left:0;right:0;z-index:100}
+</style>
+</head>
+<body>
+
+<nav class="navbar scrolled" id="navbar">
+  <div class="nav-container">
+    <a href="index.html" class="nav-logo"><span class="logo-icon">✈️</span><span class="logo-text">旅途攻略</span></a>
+    <ul class="nav-menu">
+      <li><a href="index.html">首页</a></li>
+      <li><a href="my-favorites.html" class="nav-link active">❤️ 我的收藏</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="theme-toggle" onclick="toggleTheme()" aria-label="切换深色模式">🌙</button>
+    </div>
+  </div>
+</nav>
+
+<div class="fav-page">
+  <div class="fav-container">
+    <div class="fav-header">
+      <h1>❤️ 我的收藏</h1>
+      <p>你收藏的所有旅行目的地</p>
+    </div>
+    <div class="fav-loading" id="favLoading"><div class="spinner"></div><p style="margin-top:12px">加载中…</p></div>
+    <div class="fav-grid" id="favGrid" style="display:none"></div>
+    <div class="fav-empty" id="favEmpty" style="display:none">
+      <div class="fav-empty-icon">🗺️</div>
+      <h2>还没有收藏</h2>
+      <p>去城市页面点 ❤️ 收藏，这里就能看到啦</p>
+      <a href="index.html">去发现目的地 →</a>
+    </div>
+  </div>
+</div>
+
+<script src="auth.js"></script>
+<script>
+(function(){
+  const grid = document.getElementById('favGrid');
+  const loading = document.getElementById('favLoading');
+  const empty = document.getElementById('favEmpty');
+
+  function renderFavorites(favs) {
+    loading.style.display = 'none';
+    if (!favs || favs.length === 0) {
+      empty.style.display = 'block';
+      return;
+    }
+    grid.style.display = 'grid';
+    grid.innerHTML = favs.map(f => `
+      <div class="fav-card">
+        <span class="fav-card-icon">${f.city_icon || '🏙️'}</span>
+        <div class="fav-card-info">
+          <div class="fav-card-name">${f.city_name}</div>
+          <div class="fav-card-country">${f.country}</div>
+          <div class="fav-card-date">${new Date(f.created_at).toLocaleDateString('zh-CN')}</div>
+        </div>
+        <button class="fav-card-remove" onclick="removeFav(${f.id},'${f.city_name}')" title="取消收藏">✕</button>
+      </div>
+    `).join('');
+    grid.style.display = 'grid';
+  }
+
+  window.removeFav = async function(id, name) {
+    if (!confirm(`确定取消收藏「${name}」？`)) return;
+    try {
+      await Auth.removeFavorite(id);
+      loadFavorites();
+    } catch(e) {
+      alert('操作失败：' + e.message);
+    }
+  };
+
+  async function loadFavorites() {
+    loading.style.display = 'block';
+    grid.style.display = 'none';
+    empty.style.display = 'none';
+
+    if (!Auth.isLoggedIn()) {
+      loading.style.display = 'none';
+      empty.querySelector('h2').textContent = '请先登录';
+      empty.querySelector('p').textContent = '登录后即可查看和管理你的收藏';
+      empty.querySelector('a').textContent = '🔑 去登录';
+      empty.querySelector('a').onclick = function(e){ e.preventDefault(); Auth.showLogin(); };
+      empty.style.display = 'block';
+      return;
+    }
+
+    try {
+      const favs = await Auth.getFavorites();
+      renderFavorites(favs);
+    } catch(e) {
+      loading.style.display = 'none';
+      empty.querySelector('h2').textContent = '加载失败';
+      empty.querySelector('p').textContent = e.message;
+      empty.querySelector('a').textContent = '重试';
+      empty.querySelector('a').onclick = function(e){ e.preventDefault(); loadFavorites(); };
+      empty.style.display = 'block';
+    }
+  }
+
+  // Wait for Auth to init
+  if (window.Auth && window.Auth._user !== undefined) {
+    loadFavorites();
+  } else {
+    document.addEventListener('DOMContentLoaded', () => setTimeout(loadFavorites, 300));
+  }
+  // Also listen for auth changes
+  window.onAuthChanged = loadFavorites;
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>深圳旅行攻略 - 中国 - 旅途攻略</title>
+    <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="../../styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Noto+Sans+SC:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <style>
+        .guide-itinerary {margin-top:24px}
+        .guide-itinerary-day {background:var(--clr-white,#fff);border-radius:12px;padding:20px;margin-bottom:14px;box-shadow:0 2px 8px rgba(0,0,0,.04);border:1px solid var(--clr-border,#e2e8f0)}
+        [data-theme="dark"] .guide-itinerary-day {background:#1e293b;border-color:#334155}
+        .itinerary-day-header {display:flex;align-items:center;gap:12px;margin-bottom:14px}
+        .itinerary-day-num {background:#165DFF;color:#fff;padding:4px 12px;border-radius:20px;font-weight:700;font-size:.85rem}
+        .itinerary-day-theme {font-weight:800;font-size:1.05rem;color:var(--clr-text,#1a1a2e)}
+        .itinerary-slots {display:flex;flex-direction:column;gap:8px}
+        .itinerary-slot {display:flex;align-items:flex-start;gap:10px;font-size:.92rem;color:var(--clr-text,#334155);line-height:1.7}
+        .itinerary-time {flex-shrink:0;font-weight:600;min-width:72px;color:var(--clr-text-lighter,#64748b)}
+    </style>
+</head>
+<body>
+    <nav class="navbar scrolled" id="navbar">
+        <div class="nav-container">
+            <a href="../../index.html" class="nav-logo"><span class="logo-icon">✈️</span><span class="logo-text">旅途攻略</span></a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="../../index.html" class="nav-link">首页</a></li>
+                <li><a href="../../index.html#regions" class="nav-link active">目的地</a></li>
+                <li><a href="../../index.html#tips" class="nav-link">旅行贴士</a></li>
+                <li><a href="../../my-favorites.html" class="nav-link">我的收藏</a></li>
+            </ul>
+            <button class="theme-toggle" id="themeToggle" aria-label="切换明暗主题" title="切换明暗主题">🌙</button>
+            <button class="hamburger" id="hamburger" aria-label="菜单"><span></span><span></span><span></span></button>
+        </div>
+    </nav>
+    <div class="breadcrumb"><div class="container">
+        <a href="../../index.html">首页</a><span class="breadcrumb-sep">›</span>
+        <a href="../../index.html#regions">华南地区</a><span class="breadcrumb-sep">›</span>
+        <span class="breadcrumb-current">深圳</span>
+    </div></div>
+    <section class="country-hero" style="min-height:45vh;background:linear-gradient(135deg,rgba(22,93,255,0.15),rgba(6,182,212,0.1)),linear-gradient(180deg,var(--clr-surface,#f8fafc),var(--clr-white,#fff))">
+        <div class="country-hero-content"><span class="guide-country">🚀 鹏城速度</span>
+                    <h2>深圳</h2>
+                    <div class="guide-quick-info"><span>⭐ 4.5</span></div></div>
+    </section>
+    <section class="section" style="padding-top:60px;">
+        <div class="container" style="max-width:900px;">
+            <div class="guide-section"><h3>📖 深圳概览</h3><p>深圳是中国最年轻的一线城市，从小渔村到国际化大都市只用了40年。前海的摩天大楼森林象征着中国速度，大鹏所城的石板路则保留了深圳少数不多的旧时光。这里没有厚重的历史，但有最前沿的科技、最潮的创意和最包容的年轻人。椰子鸡火锅是这座移民城市的美食发明——清甜椰青水涮文昌鸡，蘸沙姜青柠，鲜到掉眉毛。</p></div>
+            <div class="guide-section"><h3>🏛️ 必游景点</h3><div class="guide-attractions">
+            <div class="guide-attraction-item">
+                <div class="guide-attraction-num">1</div>
+                <div class="guide-attraction-content"><h4>深圳湾公园</h4><p>15公里滨海长廊，面朝香港。红树林湿地白鹭翩翩，摩天大楼在对岸的天际线上勾勒出城市的轮廓。黄昏时分跑步、骑行、发呆，是深圳最惬意的打开方式。</p></div>
+            </div>
+            <div class="guide-attraction-item">
+                <div class="guide-attraction-num">2</div>
+                <div class="guide-attraction-content"><h4>华侨城创意园</h4><p>旧工业区改造的文艺地标。涂鸦墙、独立书店、设计师买手店、精酿啤酒馆林立。周末有创意市集，到处都是好看的人和好看的店。</p></div>
+            </div>
+            <div class="guide-attraction-item">
+                <div class="guide-attraction-num">3</div>
+                <div class="guide-attraction-content"><h4>大鹏所城</h4><p>深圳少有的历史遗迹，明代海防军事城堡。石板路、古井、将军第保留完好。离较场尾海滩步行10分钟，逛完古城去海边踩水。</p></div>
+            </div>
+            <div class="guide-attraction-item">
+                <div class="guide-attraction-num">4</div>
+                <div class="guide-attraction-content"><h4>世界之窗</h4><p>把全世界的名胜打包在一个公园里——埃菲尔铁塔、金字塔、泰姬陵按比例缩小。晚上的大型歌舞表演和烟花秀很震撼。门票¥220。</p></div>
+            </div>
+</div></div>
+            <div class="guide-section"><h3>🍽️ 特色美食</h3>
+<p>① <strong>椰子鸡火锅</strong>——深圳人发明的最伟大的火锅。新鲜椰青水做锅底，煮文昌鸡3分钟即捞，蘸沙姜青柠小米辣。清甜的汤底让鸡肉的鲜美最大程度释放。润园四季是标杆。</p>
+<p>① <strong>光明乳鸽</strong>——深圳光明区的特产。选用28天的乳鸽，卤制后油炸，皮脆肉嫩汁多。一只鸽子配一瓶啤酒，是深圳老餮的私藏吃法。</p>
+<p>① <strong>沙井蚝</strong>——沙井是千年蚝乡，养蚝历史可追溯到宋代。生蚝肥美鲜甜，可以生吃、炭烤、蒜蓉蒸或做成蚝烙。每年12月的金蚝节是蚝的狂欢。</p>
+</div>
+            <div class="guide-section"><h3>🗺️ 三天行程建议</h3><div class="guide-itinerary">
+                    <div class="guide-itinerary-day">
+                        <div class="itinerary-day-header"><span class="itinerary-day-num">Day 1</span><span class="itinerary-day-theme">摩登鹏城</span></div>
+                        <div class="itinerary-slots">
+                            <div class="itinerary-slot"><span class="itinerary-time">🌅 上午</span><span>深圳湾公园骑行</span></div>
+                            <div class="itinerary-slot"><span class="itinerary-time">☀️ 下午</span><span>人才公园 → 万象天地</span></div>
+                            <div class="itinerary-slot"><span class="itinerary-time">🌙 晚上</span><span>欢乐海岸看水秀表演</span></div>
+                        </div>
+                    </div>
+                    <div class="guide-itinerary-day">
+                        <div class="itinerary-day-header"><span class="itinerary-day-num">Day 2</span><span class="itinerary-day-theme">文艺漫步</span></div>
+                        <div class="itinerary-slots">
+                            <div class="itinerary-slot"><span class="itinerary-time">🌅 上午</span><span>华侨城创意园</span></div>
+                            <div class="itinerary-slot"><span class="itinerary-time">☀️ 下午</span><span>海上世界文化艺术中心</span></div>
+                            <div class="itinerary-slot"><span class="itinerary-time">🌙 晚上</span><span>蛇口老街吃海鲜烧烤</span></div>
+                        </div>
+                    </div>
+                    <div class="guide-itinerary-day">
+                        <div class="itinerary-day-header"><span class="itinerary-day-num">Day 3</span><span class="itinerary-day-theme">山海古城</span></div>
+                        <div class="itinerary-slots">
+                            <div class="itinerary-slot"><span class="itinerary-time">🌅 上午</span><span>大鹏所城</span></div>
+                            <div class="itinerary-slot"><span class="itinerary-time">☀️ 下午</span><span>较场尾海滩</span></div>
+                            <div class="itinerary-slot"><span class="itinerary-time">🌙 晚上</span><span>返回市区吃椰子鸡火锅</span></div>
+                        </div>
+                    </div>
+</div></div>
+            <div class="guide-section" style="text-align:center;padding-top:20px;">
+                <a href="../../index.html#regions" class="btn-primary" style="display:inline-block;padding:14px 40px;border-radius:50px;text-decoration:none;color:white;">← 返回华南地区列表</a>
+            </div>
+        </div>
+    </section>
+    <footer class="footer"><div class="container">
+        <div class="footer-grid">
+            <div class="footer-col"><h4>✈️ 旅途攻略</h4><p>致力于为旅行爱好者提供最全面、最实用的旅行攻略信息。</p></div>
+            <div class="footer-col"><h4>热门目的地</h4><ul><li>北京 · 千年帝都</li><li>上海 · 魔都魅力</li><li>成都 · 天府之国</li><li>西安 · 十三朝古都</li><li>杭州 · 人间天堂</li></ul></div>
+            <div class="footer-col"><h4>关注我们</h4><div class="social-links"><a href="#" class="social-link">📱</a><a href="#" class="social-link">💬</a><a href="#" class="social-link">📕</a><a href="#" class="social-link">🎵</a></div></div>
+        </div>
+        <div class="footer-bottom"><p>&copy; 2026 旅途攻略 Travel Guide. All rights reserved.</p></div>
+    </div></footer>
+    
+    <button class="share-btn" id="shareBtn" title="分享此页">📤</button>
+    <div class="share-popup" id="sharePopup">
+        <h4>📤 分享此页</h4>
+        <div class="share-options">
+            <button class="share-option" id="shareCopy"><span class="share-icon">🔗</span><span class="share-text">复制链接</span></button>
+            <button class="share-option" id="shareWeibo"><span class="share-icon">📢</span><span class="share-text">分享到微博</span></button>
+            <button class="share-option" id="shareWechat"><span class="share-icon">💬</span><span class="share-text">微信分享</span></button>
+        </div>
+    </div>
+
+    <button class="fav-btn" id="favBtn" title="收藏此城市" onclick="toggleFav('深圳','中国','shenzhen','🚀')">
+        <span class="fav-icon">🤍</span> 收藏
+    </button>
+    <script>
+    (function(){
+        var btn = document.getElementById('favBtn');
+        if (!btn) return;
+        setTimeout(async function(){
+            if (typeof Auth !== 'undefined' && Auth.isLoggedIn()) {
+                try {
+                    var f = await Auth.isFavorited('shenzhen');
+                    if (f) {
+                        btn.classList.add('favorited');
+                        btn.querySelector('.fav-icon').textContent = '❤️';
+                        btn.childNodes[btn.childNodes.length-1].textContent = ' 已收藏';
+                    }
+                } catch(e) {}
+            }
+        }, 500);
+    })();
+    async function toggleFav(name, country, slug, icon) {
+        if (typeof Auth === 'undefined') { alert('请先登录'); return; }
+        if (!Auth.isLoggedIn()) { Auth.showLogin(); return; }
+        var btn = document.getElementById('favBtn');
+        btn.disabled = true;
+        try {
+            if (btn.classList.contains('favorited')) {
+                var f = await Auth.isFavorited(slug);
+                if (f) await Auth.removeFavorite(f.id);
+                btn.classList.remove('favorited');
+                btn.querySelector('.fav-icon').textContent = '🤍';
+                btn.childNodes[btn.childNodes.length-1].textContent = ' 收藏';
+            } else {
+                await Auth.addFavorite(name, country, slug, icon);
+                btn.classList.add('favorited');
+                btn.querySelector('.fav-icon').textContent = '❤️';
+                btn.childNodes[btn.childNodes.length-1].textContent = ' 已收藏';
+            }
+        } catch(e) { alert(e.message); }
+        btn.disabled = false;
+    }
+    </script>
+
+    <button class="back-to-top visible" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+    <script>
+        document.getElementById('hamburger').addEventListener('click',function(){this.classList.toggle('active');document.getElementById('navMenu').classList.toggle('active');});
+        window.addEventListener('scroll',function(){document.querySelector('.back-to-top').classList.toggle('visible',window.scrollY>600);});
+    </script>
+    <div class="page-transition-overlay active" id="pageTransitionOverlay"></div>
+    <script>
+        window.addEventListener("DOMContentLoaded",function(){setTimeout(function(){document.getElementById("pageTransitionOverlay").classList.remove("active");},60);});
+        document.addEventListener("click",function(e){
+            var link=e.target.closest("a");if(!link||!link.href)return;
+            var url=new URL(link.href,location.origin);
+            if(url.origin!==location.origin)return;
+            if(url.pathname===location.pathname&&url.hash)return;
+            if(url.pathname===location.pathname&&!url.hash)return;
+            if(link.target==="_blank")return;
+            if(link.hasAttribute("download"))return;
+            if(e.ctrlKey||e.metaKey)return;
+            e.preventDefault();
+            document.getElementById("pageTransitionOverlay").classList.add("active");
+            setTimeout(function(){location.href=link.href;},300);
+        });
+    </script>
+    <script>
+        (function(){
+            var toggle=document.getElementById("themeToggle");
+            function g(){return localStorage.getItem("theme")||"light";}
+            function s(t){document.documentElement.setAttribute("data-theme",t);localStorage.setItem("theme",t);if(toggle)toggle.textContent=t==="dark"?"☀️":"🌙";}
+            s(g());
+            if(toggle)toggle.addEventListener("click",function(){s(g()==="dark"?"light":"dark");});
+        })();
+    </script>
+<script src="../auth.js"></script>
+</body></html>

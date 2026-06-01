@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🇮🇹 意大利热门城市 - 旅途攻略</title>
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Noto+Sans+SC:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- NAVIGATION -->
+    <nav class="navbar scrolled" id="navbar">
+        <div class="nav-container">
+            <a href="../index.html" class="nav-logo">
+                <span class="logo-icon">✈️</span>
+                <span class="logo-text">旅途攻略</span>
+            </a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="../index.html" class="nav-link">首页</a></li>
+                <li><a href="../index.html#destinations" class="nav-link active">目的地</a></li>
+                <li><a href="../index.html#food" class="nav-link">美食攻略</a></li>
+                <li><a href="../index.html#planner" class="nav-link">旅行计划</a></li>
+                <li><a href="../index.html#messages" class="nav-link">留言板</a>
+                <li><a href="../my-favorites.html" class="nav-link">我的收藏</a></li></li>
+            </ul>
+            <button class="theme-toggle" id="themeToggle" aria-label="切换明暗主题" title="切换明暗主题">🌙</button>
+            <button class="hamburger" id="hamburger" aria-label="菜单">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- BREADCRUMB -->
+    <div class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">首页</a>
+            <span class="breadcrumb-sep">›</span>
+            <span class="breadcrumb-current">🇮🇹 意大利</span>
+        </div>
+    </div>
+
+    <!-- HERO -->
+    <section class="country-hero" style="background-image: linear-gradient(rgba(30,41,59,0.5), rgba(30,41,59,0.7)), url('https://images.unsplash.com/photo-1552832230-c0197dd311b5?w=1920&q=80');">
+        <div class="country-hero-content">
+            <h1>🇮🇹 意大利</h1>
+            <p class="country-hero-desc">从古罗马帝国的辉煌遗迹到文艺复兴的艺术瑰宝，从托斯卡纳的田园风光到阿马尔菲的悬崖海岸——意大利是一本翻不完的历史画册。</p>
+            <div class="country-hero-meta">
+                <span>🏙️ 4个热门城市</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- CITY LIST -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">CITIES IN ITALY</span>
+                <h2 class="section-title">🇮🇹 意大利热门城市</h2>
+                <p class="section-desc">探索意大利最具魅力的旅游城市，每个城市都有独特的风景与故事</p>
+            </div>
+            <div class="destinations-grid">
+                
+                            <!-- Skeleton -->
+                <div class="skeleton-container" id="citySkeleton">
+                    <div class="skeleton-card"><div class="skeleton skeleton-img"></div><div class="skeleton-body"><div class="skeleton skeleton-title"></div><div class="skeleton skeleton-desc"></div><div class="skeleton skeleton-desc s2"></div><div class="skeleton skeleton-meta"></div></div></div>
+<div class="skeleton-card"><div class="skeleton skeleton-img"></div><div class="skeleton-body"><div class="skeleton skeleton-title"></div><div class="skeleton skeleton-desc"></div><div class="skeleton skeleton-desc s2"></div><div class="skeleton skeleton-meta"></div></div></div>
+<div class="skeleton-card"><div class="skeleton skeleton-img"></div><div class="skeleton-body"><div class="skeleton skeleton-title"></div><div class="skeleton skeleton-desc"></div><div class="skeleton skeleton-desc s2"></div><div class="skeleton skeleton-meta"></div></div></div>
+<div class="skeleton-card"><div class="skeleton skeleton-img"></div><div class="skeleton-body"><div class="skeleton skeleton-title"></div><div class="skeleton skeleton-desc"></div><div class="skeleton skeleton-desc s2"></div><div class="skeleton skeleton-meta"></div></div></div>
+                </div>
+            <a href="../cities/rome.html" class="city-card-link">
+                <div class="dest-card">
+                    <div class="dest-card-image">
+                        <img src="https://images.unsplash.com/photo-1552832230-c0197dd311b5?w=800&h=500&fit=crop" alt="罗马" class="card-img" loading="lazy"
+                    <button class="fav-btn" data-fav-id="city-rome" data-fav-type="city" data-fav-name="罗马" data-fav-image="https://images.unsplash.com/photo-1552832230-c0197dd311b5?w=800&h=500&fit=crop" data-fav-link="../cities/rome.html" data-fav-sub="意大利" onclick="event.preventDefault();event.stopPropagation();toggleFav(this)" title="添加收藏">🤍</button>
+                             onerror="this.style.display='none'">
+                        <span class="dest-card-tag">⭐ 4.8</span>
+                        <span class="dest-card-badge">5个景点</span>
+                        <div class="dest-card-overlay">
+                            <span>查看罗马攻略 →</span>
+                        </div>
+                    </div>
+                    <div class="dest-card-body">
+                        <h3 class="dest-card-title">罗马</h3>
+                        <p class="dest-card-desc">永恒之城，两千七百年的历史压缩在每一条鹅卵石小巷。斗兽场的断壁、许愿池的碧波、梵蒂冈的穹顶——在罗马，你永远不知道下一个拐角会有怎样的惊喜。</p>
+                        <div class="dest-card-footer">
+                            <div class="dest-card-meta">
+                                <span class="dest-meta-item">🏛️ 5个必游景点</span>
+                                <span class="dest-meta-item">⭐ 4.8</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </a>
+            <a href="../cities/venice.html" class="city-card-link">
+                <div class="dest-card">
+                    <div class="dest-card-image">
+                        <img src="https://images.unsplash.com/photo-1514890547357-a9ee288728e0?w=800&h=500&fit=crop" alt="威尼斯" class="card-img" loading="lazy"
+                    <button class="fav-btn" data-fav-id="city-venice" data-fav-type="city" data-fav-name="威尼斯" data-fav-image="https://images.unsplash.com/photo-1514890547357-a9ee288728e0?w=800&h=500&fit=crop" data-fav-link="../cities/venice.html" data-fav-sub="意大利" onclick="event.preventDefault();event.stopPropagation();toggleFav(this)" title="添加收藏">🤍</button>
+                             onerror="this.style.display='none'">
+                        <span class="dest-card-tag">⭐ 4.7</span>
+                        <span class="dest-card-badge">5个景点</span>
+                        <div class="dest-card-overlay">
+                            <span>查看威尼斯攻略 →</span>
+                        </div>
+                    </div>
+                    <div class="dest-card-body">
+                        <h3 class="dest-card-title">威尼斯</h3>
+                        <p class="dest-card-desc">水上迷宫，118座岛屿由400多座桥梁连接。贡多拉穿过叹息桥的瞬间、圣马可广场的鸽子与钟声、彩色岛（Burano）的彩虹房屋——威尼斯是世界上独一无二的城市。</p>
+                        <div class="dest-card-footer">
+                            <div class="dest-card-meta">
+                                <span class="dest-meta-item">🏛️ 5个必游景点</span>
+                                <span class="dest-meta-item">⭐ 4.7</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </a>
+            <a href="../cities/florence.html" class="city-card-link">
+                <div class="dest-card">
+                    <div class="dest-card-image">
+                        <img src="https://images.unsplash.com/photo-1543429257-3eb0b65d9c58?w=800&h=500&fit=crop" alt="佛罗伦萨" class="card-img" loading="lazy"
+                    <button class="fav-btn" data-fav-id="city-florence" data-fav-type="city" data-fav-name="佛罗伦萨" data-fav-image="https://images.unsplash.com/photo-1543429257-3eb0b65d9c58?w=800&h=500&fit=crop" data-fav-link="../cities/florence.html" data-fav-sub="意大利" onclick="event.preventDefault();event.stopPropagation();toggleFav(this)" title="添加收藏">🤍</button>
+                             onerror="this.style.display='none'">
+                        <span class="dest-card-tag">⭐ 4.8</span>
+                        <span class="dest-card-badge">5个景点</span>
+                        <div class="dest-card-overlay">
+                            <span>查看佛罗伦萨攻略 →</span>
+                        </div>
+                    </div>
+                    <div class="dest-card-body">
+                        <h3 class="dest-card-title">佛罗伦萨</h3>
+                        <p class="dest-card-desc">文艺复兴的摇篮，米开朗基罗、达芬奇、但丁曾经漫步的街道。乌菲兹美术馆的波提切利、圣母百花大教堂的红色穹顶、老桥上金光闪闪的珠宝店——每个角落都是艺术。</p>
+                        <div class="dest-card-footer">
+                            <div class="dest-card-meta">
+                                <span class="dest-meta-item">🏛️ 5个必游景点</span>
+                                <span class="dest-meta-item">⭐ 4.8</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </a>
+            <a href="../cities/milan.html" class="city-card-link">
+                <div class="dest-card">
+                    <div class="dest-card-image">
+                        <img src="https://images.unsplash.com/photo-1553913861-c0fddf2619ee?w=800&h=500&fit=crop" alt="米兰" class="card-img" loading="lazy"
+                    <button class="fav-btn" data-fav-id="city-milan" data-fav-type="city" data-fav-name="米兰" data-fav-image="https://images.unsplash.com/photo-1553913861-c0fddf2619ee?w=800&h=500&fit=crop" data-fav-link="../cities/milan.html" data-fav-sub="意大利" onclick="event.preventDefault();event.stopPropagation();toggleFav(this)" title="添加收藏">🤍</button>
+                             onerror="this.style.display='none'">
+                        <span class="dest-card-tag">⭐ 4.6</span>
+                        <span class="dest-card-badge">5个景点</span>
+                        <div class="dest-card-overlay">
+                            <span>查看米兰攻略 →</span>
+                        </div>
+                    </div>
+                    <div class="dest-card-body">
+                        <h3 class="dest-card-title">米兰</h3>
+                        <p class="dest-card-desc">意大利的时尚与设计之都。哥特式杰作米兰大教堂的白色尖塔刺破天际、达芬奇《最后的晚餐》的千年之谜、埃马努埃莱二世拱廊的奢侈橱窗——米兰是古典与现代的交汇点。</p>
+                        <div class="dest-card-footer">
+                            <div class="dest-card-meta">
+                                <span class="dest-meta-item">🏛️ 5个必游景点</span>
+                                <span class="dest-meta-item">⭐ 4.6</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>✈️ 旅途攻略</h4>
+                    <p>致力于为旅行爱好者提供最全面、最实用的旅行攻略信息。让每一次出发都充满期待。</p>
+                </div>
+                <div class="footer-col">
+                    <h4>快速链接</h4>
+                    <ul>
+                        <li><a href="../index.html">首页</a></li>
+                        <li><a href="japan.html">🇮🇹 意大利</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>热门目的地</h4>
+                    <ul>
+                        <li>日本 · 东京</li><li>法国 · 巴黎</li><li>泰国 · 曼谷</li><li>意大利 · 罗马</li><li>英国 · 伦敦</li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>关注我们</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link" title="微博">📱</a>
+                        <a href="#" class="social-link" title="微信">💬</a>
+                        <a href="#" class="social-link" title="小红书">📕</a>
+                        <a href="#" class="social-link" title="抖音">🎵</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 旅途攻略 Travel Guide. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    
+    <!-- ========== SHARE BUTTON ========== -->
+    <button class="share-btn" id="shareBtn" title="分享此页">📤</button>
+    <div class="share-popup" id="sharePopup">
+        <h4>📤 分享此页</h4>
+        <div class="share-options">
+            <button class="share-option" id="shareCopy">
+                <span class="share-icon">🔗</span><span class="share-text">复制链接</span>
+            </button>
+            <button class="share-option" id="shareWeibo">
+                <span class="share-icon">📢</span><span class="share-text">分享到微博</span>
+            </button>
+            <button class="share-option" id="shareWechat">
+                <span class="share-icon">💬</span><span class="share-text">微信分享</span>
+            </button>
+        </div>
+    </div>
+
+    <button class="back-to-top visible" id="backToTop" aria-label="回到顶部" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+    <script src="../script.js"></script>
+    <script>
+        // Hamburger
+        document.getElementById('hamburger').addEventListener('click', function() {
+            this.classList.toggle('active');
+            document.getElementById('navMenu').classList.toggle('active');
+        });
+    </script>
+
+    <script>
+        window.addEventListener("load", function() {
+            var skel = document.getElementById("citySkeleton");
+            if (skel) skel.classList.add("loaded");
+        });
+    </script>
+
+    <!-- Page transition overlay -->
+    <div class="page-transition-overlay active" id="pageTransitionOverlay"></div>
+    <script>
+        window.addEventListener("DOMContentLoaded", function() {
+            setTimeout(function() {
+                document.getElementById("pageTransitionOverlay").classList.remove("active");
+            }, 60);
+        });
+        document.addEventListener("click", function(e) {
+            var link = e.target.closest("a");
+            if (!link || !link.href) return;
+            var url = new URL(link.href, location.origin);
+            if (url.origin !== location.origin) return;
+            if (url.pathname === location.pathname && url.hash) return;
+            if (url.pathname === location.pathname && !url.hash) return;
+            if (link.target === "_blank") return;
+            if (link.hasAttribute("download")) return;
+            if (e.ctrlKey || e.metaKey) return;
+            e.preventDefault();
+            document.getElementById("pageTransitionOverlay").classList.add("active");
+            setTimeout(function() { location.href = link.href; }, 300);
+        });
+    </script>
+    <script>
+        (function() {
+            var t = localStorage.getItem("theme") || "light";
+            document.documentElement.setAttribute("data-theme", t);
+            var toggle = document.getElementById("themeToggle");
+            if (toggle) toggle.textContent = t === "dark" ? "☀️" : "🌙";
+        })();
+    </script>
+
+<script src="../auth.js"></script>
+</body>
+</html>

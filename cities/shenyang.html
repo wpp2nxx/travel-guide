@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>沈阳旅行攻略 - 中国 - 旅途攻略</title>
+    <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="../../styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Noto+Sans+SC:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <style>
+        .guide-itinerary {margin-top:24px}
+        .guide-itinerary-day {background:var(--clr-white,#fff);border-radius:12px;padding:20px;margin-bottom:14px;box-shadow:0 2px 8px rgba(0,0,0,.04);border:1px solid var(--clr-border,#e2e8f0)}
+        [data-theme="dark"] .guide-itinerary-day {background:#1e293b;border-color:#334155}
+        .itinerary-day-header {display:flex;align-items:center;gap:12px;margin-bottom:14px}
+        .itinerary-day-num {background:#165DFF;color:#fff;padding:4px 12px;border-radius:20px;font-weight:700;font-size:.85rem}
+        .itinerary-day-theme {font-weight:800;font-size:1.05rem;color:var(--clr-text,#1a1a2e)}
+        .itinerary-slots {display:flex;flex-direction:column;gap:8px}
+        .itinerary-slot {display:flex;align-items:flex-start;gap:10px;font-size:.92rem;color:var(--clr-text,#334155);line-height:1.7}
+        .itinerary-time {flex-shrink:0;font-weight:600;min-width:72px;color:var(--clr-text-lighter,#64748b)}
+    </style>
+</head>
+<body>
+    <nav class="navbar scrolled" id="navbar">
+        <div class="nav-container">
+            <a href="../../index.html" class="nav-logo"><span class="logo-icon">✈️</span><span class="logo-text">旅途攻略</span></a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="../../index.html" class="nav-link">首页</a></li>
+                <li><a href="../../index.html#regions" class="nav-link active">目的地</a></li>
+                <li><a href="../../index.html#tips" class="nav-link">旅行贴士</a></li>
+                <li><a href="../../my-favorites.html" class="nav-link">我的收藏</a></li>
+            </ul>
+            <button class="theme-toggle" id="themeToggle" aria-label="切换明暗主题" title="切换明暗主题">🌙</button>
+            <button class="hamburger" id="hamburger" aria-label="菜单"><span></span><span></span><span></span></button>
+        </div>
+    </nav>
+    <div class="breadcrumb"><div class="container">
+        <a href="../../index.html">首页</a><span class="breadcrumb-sep">›</span>
+        <a href="../../index.html#regions">东北地区</a><span class="breadcrumb-sep">›</span>
+        <span class="breadcrumb-current">沈阳</span>
+    </div></div>
+    <section class="country-hero" style="min-height:45vh;background:linear-gradient(135deg,rgba(22,93,255,0.15),rgba(6,182,212,0.1)),linear-gradient(180deg,var(--clr-surface,#f8fafc),var(--clr-white,#fff))">
+        <div class="country-hero-content"><span class="guide-country">🏰 盛京故地</span>
+                    <h2>沈阳</h2>
+                    <div class="guide-quick-info"><span>⭐ 4.4</span></div></div>
+    </section>
+    <section class="section" style="padding-top:60px;">
+        <div class="container" style="max-width:900px;">
+            <div class="guide-section"><h3>📖 沈阳概览</h3><p>沈阳是清朝的发祥地，盛京的红墙金瓦不输北京故宫。张氏帅府记录了大帅张作霖和少帅张学良两代人的传奇。西塔街的朝鲜族风情让你不出国门感受异域文化。鸡架配老雪花是沈阳深夜的灵魂——一座一年能吃掉全国一半鸡架的城市，对吃的执着你想象不到。</p></div>
+            <div class="guide-section"><h3>🏛️ 必游景点</h3><div class="guide-attractions">
+            <div class="guide-attraction-item">
+                <div class="guide-attraction-num">1</div>
+                <div class="guide-attraction-content"><h4>沈阳故宫</h4><p>中国仅存的两大完整皇家宫殿群之一（另一个是北京故宫）。虽比北京故宫小，但满族特色鲜明——大政殿的八角重檐独一无二。门票¥60。</p></div>
+            </div>
+            <div class="guide-attraction-item">
+                <div class="guide-attraction-num">2</div>
+                <div class="guide-attraction-content"><h4>张氏帅府</h4><p>张作霖张学良父子的官邸和私宅。大青楼、小青楼、赵四小姐楼建筑风格中西合璧。帅府内的老虎厅是张学良处决杨宇霆和常荫槐的地方，是「杨常事件」的发生地。</p></div>
+            </div>
+            <div class="guide-attraction-item">
+                <div class="guide-attraction-num">3</div>
+                <div class="guide-attraction-content"><h4>九·一八历史博物馆</h4><p>为纪念九一八事变而建。入口的残历碑雕塑令人触目惊心——时间永远停在1931年9月18日。馆内全面展示了东北沦陷14年的苦难历史。免费参观。</p></div>
+            </div>
+            <div class="guide-attraction-item">
+                <div class="guide-attraction-num">4</div>
+                <div class="guide-attraction-content"><h4>西塔街</h4><p>中国最大的朝鲜族聚居区之一。整条街都是韩文招牌，烤肉、冷面、辣白菜的味道飘散在空气中。是沈阳最具异域风情的街区，晚上尤其热闹。</p></div>
+            </div>
+</div></div>
+            <div class="guide-section"><h3>🍽️ 特色美食</h3>
+<p>① <strong>沈阳鸡架</strong>——沈阳是全国吃鸡架最多的城市。熏、酱、烤、炸、凉拌——鸡架有一千种吃法。老四季的抻面配鸡架是沈阳人深夜的灵魂伴侣，再来一瓶老雪花啤酒。</p>
+<p>① <strong>朝鲜冷面</strong>——西塔街的冷面最正宗。荞麦面条筋道爽滑，冰凉的酸甜汤汁泡着泡菜、牛肉、鸡蛋和黄瓜丝。夏天一碗下肚，暑气全消。</p>
+<p>① <strong>锅包肉</strong>——虽然哈尔滨也争，沈阳人觉得自家的锅包肉才是正统。猪里脊挂糊炸至金黄酥脆，浇上酸甜汁。外酥里嫩，酸甜可口，是老少皆宜的国民菜。</p>
+</div>
+            <div class="guide-section"><h3>🗺️ 三天行程建议</h3><div class="guide-itinerary">
+                    <div class="guide-itinerary-day">
+                        <div class="itinerary-day-header"><span class="itinerary-day-num">Day 1</span><span class="itinerary-day-theme">大清开国</span></div>
+                        <div class="itinerary-slots">
+                            <div class="itinerary-slot"><span class="itinerary-time">🌅 上午</span><span>沈阳故宫</span></div>
+                            <div class="itinerary-slot"><span class="itinerary-time">☀️ 下午</span><span>中街 → 东北陆军讲武堂</span></div>
+                            <div class="itinerary-slot"><span class="itinerary-time">🌙 晚上</span><span>中街吃炸串和老边饺子</span></div>
+                        </div>
+                    </div>
+                    <div class="guide-itinerary-day">
+                        <div class="itinerary-day-header"><span class="itinerary-day-num">Day 2</span><span class="itinerary-day-theme">民国风云</span></div>
+                        <div class="itinerary-slots">
+                            <div class="itinerary-slot"><span class="itinerary-time">🌅 上午</span><span>张氏帅府 → 赵四小姐楼</span></div>
+                            <div class="itinerary-slot"><span class="itinerary-time">☀️ 下午</span><span>九·一八历史博物馆</span></div>
+                            <div class="itinerary-slot"><span class="itinerary-time">🌙 晚上</span><span>西塔街朝鲜烤肉</span></div>
+                        </div>
+                    </div>
+                    <div class="guide-itinerary-day">
+                        <div class="itinerary-day-header"><span class="itinerary-day-num">Day 3</span><span class="itinerary-day-theme">鸡架帝国</span></div>
+                        <div class="itinerary-slots">
+                            <div class="itinerary-slot"><span class="itinerary-time">🌅 上午</span><span>北陵公园（清昭陵）</span></div>
+                            <div class="itinerary-slot"><span class="itinerary-time">☀️ 下午</span><span>1905文化创意园</span></div>
+                            <div class="itinerary-slot"><span class="itinerary-time">🌙 晚上</span><span>老四季抻面 → 鸡架配老雪花</span></div>
+                        </div>
+                    </div>
+</div></div>
+            <div class="guide-section" style="text-align:center;padding-top:20px;">
+                <a href="../../index.html#regions" class="btn-primary" style="display:inline-block;padding:14px 40px;border-radius:50px;text-decoration:none;color:white;">← 返回东北地区列表</a>
+            </div>
+        </div>
+    </section>
+    <footer class="footer"><div class="container">
+        <div class="footer-grid">
+            <div class="footer-col"><h4>✈️ 旅途攻略</h4><p>致力于为旅行爱好者提供最全面、最实用的旅行攻略信息。</p></div>
+            <div class="footer-col"><h4>热门目的地</h4><ul><li>北京 · 千年帝都</li><li>上海 · 魔都魅力</li><li>成都 · 天府之国</li><li>西安 · 十三朝古都</li><li>杭州 · 人间天堂</li></ul></div>
+            <div class="footer-col"><h4>关注我们</h4><div class="social-links"><a href="#" class="social-link">📱</a><a href="#" class="social-link">💬</a><a href="#" class="social-link">📕</a><a href="#" class="social-link">🎵</a></div></div>
+        </div>
+        <div class="footer-bottom"><p>&copy; 2026 旅途攻略 Travel Guide. All rights reserved.</p></div>
+    </div></footer>
+    
+    <button class="share-btn" id="shareBtn" title="分享此页">📤</button>
+    <div class="share-popup" id="sharePopup">
+        <h4>📤 分享此页</h4>
+        <div class="share-options">
+            <button class="share-option" id="shareCopy"><span class="share-icon">🔗</span><span class="share-text">复制链接</span></button>
+            <button class="share-option" id="shareWeibo"><span class="share-icon">📢</span><span class="share-text">分享到微博</span></button>
+            <button class="share-option" id="shareWechat"><span class="share-icon">💬</span><span class="share-text">微信分享</span></button>
+        </div>
+    </div>
+
+    <button class="fav-btn" id="favBtn" title="收藏此城市" onclick="toggleFav('沈阳','中国','shenyang','🏰')">
+        <span class="fav-icon">🤍</span> 收藏
+    </button>
+    <script>
+    (function(){
+        var btn = document.getElementById('favBtn');
+        if (!btn) return;
+        setTimeout(async function(){
+            if (typeof Auth !== 'undefined' && Auth.isLoggedIn()) {
+                try {
+                    var f = await Auth.isFavorited('shenyang');
+                    if (f) {
+                        btn.classList.add('favorited');
+                        btn.querySelector('.fav-icon').textContent = '❤️';
+                        btn.childNodes[btn.childNodes.length-1].textContent = ' 已收藏';
+                    }
+                } catch(e) {}
+            }
+        }, 500);
+    })();
+    async function toggleFav(name, country, slug, icon) {
+        if (typeof Auth === 'undefined') { alert('请先登录'); return; }
+        if (!Auth.isLoggedIn()) { Auth.showLogin(); return; }
+        var btn = document.getElementById('favBtn');
+        btn.disabled = true;
+        try {
+            if (btn.classList.contains('favorited')) {
+                var f = await Auth.isFavorited(slug);
+                if (f) await Auth.removeFavorite(f.id);
+                btn.classList.remove('favorited');
+                btn.querySelector('.fav-icon').textContent = '🤍';
+                btn.childNodes[btn.childNodes.length-1].textContent = ' 收藏';
+            } else {
+                await Auth.addFavorite(name, country, slug, icon);
+                btn.classList.add('favorited');
+                btn.querySelector('.fav-icon').textContent = '❤️';
+                btn.childNodes[btn.childNodes.length-1].textContent = ' 已收藏';
+            }
+        } catch(e) { alert(e.message); }
+        btn.disabled = false;
+    }
+    </script>
+
+    <button class="back-to-top visible" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+    <script>
+        document.getElementById('hamburger').addEventListener('click',function(){this.classList.toggle('active');document.getElementById('navMenu').classList.toggle('active');});
+        window.addEventListener('scroll',function(){document.querySelector('.back-to-top').classList.toggle('visible',window.scrollY>600);});
+    </script>
+    <div class="page-transition-overlay active" id="pageTransitionOverlay"></div>
+    <script>
+        window.addEventListener("DOMContentLoaded",function(){setTimeout(function(){document.getElementById("pageTransitionOverlay").classList.remove("active");},60);});
+        document.addEventListener("click",function(e){
+            var link=e.target.closest("a");if(!link||!link.href)return;
+            var url=new URL(link.href,location.origin);
+            if(url.origin!==location.origin)return;
+            if(url.pathname===location.pathname&&url.hash)return;
+            if(url.pathname===location.pathname&&!url.hash)return;
+            if(link.target==="_blank")return;
+            if(link.hasAttribute("download"))return;
+            if(e.ctrlKey||e.metaKey)return;
+            e.preventDefault();
+            document.getElementById("pageTransitionOverlay").classList.add("active");
+            setTimeout(function(){location.href=link.href;},300);
+        });
+    </script>
+    <script>
+        (function(){
+            var toggle=document.getElementById("themeToggle");
+            function g(){return localStorage.getItem("theme")||"light";}
+            function s(t){document.documentElement.setAttribute("data-theme",t);localStorage.setItem("theme",t);if(toggle)toggle.textContent=t==="dark"?"☀️":"🌙";}
+            s(g());
+            if(toggle)toggle.addEventListener("click",function(){s(g()==="dark"?"light":"dark");});
+        })();
+    </script>
+<script src="../auth.js"></script>
+</body></html>

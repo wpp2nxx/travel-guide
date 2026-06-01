@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>提交成功</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      background: linear-gradient(135deg, #f0f7ff 0%, #e6f0ff 100%);
+      color: #333;
+    }
+    .success-card {
+      background: white;
+      padding: 48px 64px;
+      border-radius: 16px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+      text-align: center;
+    }
+    h1 {
+      color: #165DFF;
+      margin-bottom: 16px;
+      font-size: 28px;
+    }
+    p {
+      margin-bottom: 32px;
+      color: #666;
+    }
+    a {
+      color: #165DFF;
+      text-decoration: none;
+      font-weight: 500;
+      padding: 12px 24px;
+      border: 1px solid #165DFF;
+      border-radius: 8px;
+      transition: all 0.2s;
+    }
+    a:hover {
+      background: #165DFF;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+  <div class="success-card">
+    <h1>✅ 消息发送成功！</h1>
+    <p>我们会在24小时内回复你的留言</p>
+    <a href="index.html">← 返回首页</a>
+  </div>
+
+<script src="auth.js"></script>
+</body>
+</html>

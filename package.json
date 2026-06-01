@@ -1,0 +1,16 @@
+{
+  "name": "travel-guide",
+  "version": "2.0.0",
+  "description": "旅行攻略网站 - Express.js on Render",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0",
+    "@supabase/supabase-js": "^2.106.2",
+    "jsonwebtoken": "^9.0.3",
+    "dotenv": "^17.0.0"
+  }
+}

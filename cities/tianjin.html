@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>天津旅行攻略 - 中国 - 旅途攻略</title>
+    <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="../../styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Noto+Sans+SC:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <style>
+        .guide-itinerary {margin-top:24px}
+        .guide-itinerary-day {background:var(--clr-white,#fff);border-radius:12px;padding:20px;margin-bottom:14px;box-shadow:0 2px 8px rgba(0,0,0,.04);border:1px solid var(--clr-border,#e2e8f0)}
+        [data-theme="dark"] .guide-itinerary-day {background:#1e293b;border-color:#334155}
+        .itinerary-day-header {display:flex;align-items:center;gap:12px;margin-bottom:14px}
+        .itinerary-day-num {background:#165DFF;color:#fff;padding:4px 12px;border-radius:20px;font-weight:700;font-size:.85rem}
+        .itinerary-day-theme {font-weight:800;font-size:1.05rem;color:var(--clr-text,#1a1a2e)}
+        .itinerary-slots {display:flex;flex-direction:column;gap:8px}
+        .itinerary-slot {display:flex;align-items:flex-start;gap:10px;font-size:.92rem;color:var(--clr-text,#334155);line-height:1.7}
+        .itinerary-time {flex-shrink:0;font-weight:600;min-width:72px;color:var(--clr-text-lighter,#64748b)}
+    </style>
+</head>
+<body>
+    <nav class="navbar scrolled" id="navbar">
+        <div class="nav-container">
+            <a href="../../index.html" class="nav-logo"><span class="logo-icon">✈️</span><span class="logo-text">旅途攻略</span></a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="../../index.html" class="nav-link">首页</a></li>
+                <li><a href="../../index.html#regions" class="nav-link active">目的地</a></li>
+                <li><a href="../../index.html#tips" class="nav-link">旅行贴士</a></li>
+                <li><a href="../../my-favorites.html" class="nav-link">我的收藏</a></li>
+            </ul>
+            <button class="theme-toggle" id="themeToggle" aria-label="切换明暗主题" title="切换明暗主题">🌙</button>
+            <button class="hamburger" id="hamburger" aria-label="菜单"><span></span><span></span><span></span></button>
+        </div>
+    </nav>
+    <div class="breadcrumb"><div class="container">
+        <a href="../../index.html">首页</a><span class="breadcrumb-sep">›</span>
+        <a href="../../index.html#regions">华北地区</a><span class="breadcrumb-sep">›</span>
+        <span class="breadcrumb-current">天津</span>
+    </div></div>
+    <section class="country-hero" style="min-height:45vh;background:linear-gradient(135deg,rgba(22,93,255,0.15),rgba(6,182,212,0.1)),linear-gradient(180deg,var(--clr-surface,#f8fafc),var(--clr-white,#fff))">
+        <div class="country-hero-content"><span class="guide-country">🌉 渤海明珠</span>
+                    <h2>天津</h2>
+                    <div class="guide-quick-info"><span>⭐ 4.4</span></div></div>
+    </section>
+    <section class="section" style="padding-top:60px;">
+        <div class="container" style="max-width:900px;">
+            <div class="guide-section"><h3>📖 天津概览</h3><p>天津是北方最大的港口城市，一座中西合璧的「万国建筑博览馆」。五大道的小洋楼藏着近代中国的风云往事，海河的夜景璀璨如星河。天津人的幽默刻在骨子里——听一场茶馆相声，吃一套煎饼果子，这座城市的松弛感会让你爱上它。</p></div>
+            <div class="guide-section"><h3>🏛️ 必游景点</h3><div class="guide-attractions">
+            <div class="guide-attraction-item">
+                <div class="guide-attraction-num">1</div>
+                <div class="guide-attraction-content"><h4>五大道</h4><p>2000多栋不同国家风格的花园洋房聚集地，有「万国建筑博览馆」之称。英式、法式、意式、德式建筑鳞次栉比。推荐租自行车游览，在庆王府和民园广场多停留。</p></div>
+            </div>
+            <div class="guide-attraction-item">
+                <div class="guide-attraction-num">2</div>
+                <div class="guide-attraction-content"><h4>天津之眼</h4><p>建在永乐桥上的巨型摩天轮，是世界上唯一建在桥上的摩天轮。夜晚灯光璀璨，坐一圈约30分钟，俯瞰海河夜景和海河两岸的城市风光。</p></div>
+            </div>
+            <div class="guide-attraction-item">
+                <div class="guide-attraction-num">3</div>
+                <div class="guide-attraction-content"><h4>古文化街</h4><p>津门故里，5A级景区。泥人张、杨柳青年画、风筝魏等非遗手工艺店集中。耳朵眼炸糕、十八街麻花、狗不理包子都在这里可以尝到。</p></div>
+            </div>
+            <div class="guide-attraction-item">
+                <div class="guide-attraction-num">4</div>
+                <div class="guide-attraction-content"><h4>意大利风情区</h4><p>原意大利租界，亚洲唯一保存完好的意大利式建筑群。马可波罗广场为中心，周边遍布意式餐厅和酒吧。傍晚时分最有情调，适合拍照和闲逛。</p></div>
+            </div>
+</div></div>
+            <div class="guide-section"><h3>🍽️ 特色美食</h3>
+<p>① <strong>煎饼果子</strong>——天津早餐的灵魂。绿豆面摊薄，打上鸡蛋，夹入酥脆的馃篦儿（薄脆），抹上面酱和辣酱。正宗的天津煎饼果子不加火腿肠和生菜——那叫邪教。</p>
+<p>① <strong>狗不理包子</strong>——百年老字号，每个包子18个褶，形似菊花。猪肉大葱馅最经典，皮薄馅大汁多。虽然价格不菲，但尝一次是来天津的仪式感。</p>
+<p>① <strong>耳朵眼炸糕</strong>——糯米面裹红豆沙馅，炸至金黄酥脆，外酥里糯，甜而不腻。创始于光绪年间，因店铺紧邻耳朵眼胡同而得名。</p>
+</div>
+            <div class="guide-section"><h3>🗺️ 三天行程建议</h3><div class="guide-itinerary">
+                    <div class="guide-itinerary-day">
+                        <div class="itinerary-day-header"><span class="itinerary-day-num">Day 1</span><span class="itinerary-day-theme">万国风情</span></div>
+                        <div class="itinerary-slots">
+                            <div class="itinerary-slot"><span class="itinerary-time">🌅 上午</span><span>五大道骑自行车</span></div>
+                            <div class="itinerary-slot"><span class="itinerary-time">☀️ 下午</span><span>意大利风情区 → 梁启超故居</span></div>
+                            <div class="itinerary-slot"><span class="itinerary-time">🌙 晚上</span><span>天津之眼夜景</span></div>
+                        </div>
+                    </div>
+                    <div class="guide-itinerary-day">
+                        <div class="itinerary-day-header"><span class="itinerary-day-num">Day 2</span><span class="itinerary-day-theme">津门烟火</span></div>
+                        <div class="itinerary-slots">
+                            <div class="itinerary-slot"><span class="itinerary-time">🌅 上午</span><span>古文化街 → 天后宫</span></div>
+                            <div class="itinerary-slot"><span class="itinerary-time">☀️ 下午</span><span>瓷房子 → 西开教堂</span></div>
+                            <div class="itinerary-slot"><span class="itinerary-time">🌙 晚上</span><span>名流茶馆听相声</span></div>
+                        </div>
+                    </div>
+                    <div class="guide-itinerary-day">
+                        <div class="itinerary-day-header"><span class="itinerary-day-num">Day 3</span><span class="itinerary-day-theme">滨海探秘</span></div>
+                        <div class="itinerary-slots">
+                            <div class="itinerary-slot"><span class="itinerary-time">🌅 上午</span><span>泰达航母主题公园</span></div>
+                            <div class="itinerary-slot"><span class="itinerary-time">☀️ 下午</span><span>国家海洋博物馆</span></div>
+                            <div class="itinerary-slot"><span class="itinerary-time">🌙 晚上</span><span>滨海新区海边看日落</span></div>
+                        </div>
+                    </div>
+</div></div>
+            <div class="guide-section" style="text-align:center;padding-top:20px;">
+                <a href="../../index.html#regions" class="btn-primary" style="display:inline-block;padding:14px 40px;border-radius:50px;text-decoration:none;color:white;">← 返回华北地区列表</a>
+            </div>
+        </div>
+    </section>
+    <footer class="footer"><div class="container">
+        <div class="footer-grid">
+            <div class="footer-col"><h4>✈️ 旅途攻略</h4><p>致力于为旅行爱好者提供最全面、最实用的旅行攻略信息。</p></div>
+            <div class="footer-col"><h4>热门目的地</h4><ul><li>北京 · 千年帝都</li><li>上海 · 魔都魅力</li><li>成都 · 天府之国</li><li>西安 · 十三朝古都</li><li>杭州 · 人间天堂</li></ul></div>
+            <div class="footer-col"><h4>关注我们</h4><div class="social-links"><a href="#" class="social-link">📱</a><a href="#" class="social-link">💬</a><a href="#" class="social-link">📕</a><a href="#" class="social-link">🎵</a></div></div>
+        </div>
+        <div class="footer-bottom"><p>&copy; 2026 旅途攻略 Travel Guide. All rights reserved.</p></div>
+    </div></footer>
+    
+    <button class="share-btn" id="shareBtn" title="分享此页">📤</button>
+    <div class="share-popup" id="sharePopup">
+        <h4>📤 分享此页</h4>
+        <div class="share-options">
+            <button class="share-option" id="shareCopy"><span class="share-icon">🔗</span><span class="share-text">复制链接</span></button>
+            <button class="share-option" id="shareWeibo"><span class="share-icon">📢</span><span class="share-text">分享到微博</span></button>
+            <button class="share-option" id="shareWechat"><span class="share-icon">💬</span><span class="share-text">微信分享</span></button>
+        </div>
+    </div>
+
+    <button class="fav-btn" id="favBtn" title="收藏此城市" onclick="toggleFav('天津','中国','tianjin','🌉')">
+        <span class="fav-icon">🤍</span> 收藏
+    </button>
+    <script>
+    (function(){
+        var btn = document.getElementById('favBtn');
+        if (!btn) return;
+        setTimeout(async function(){
+            if (typeof Auth !== 'undefined' && Auth.isLoggedIn()) {
+                try {
+                    var f = await Auth.isFavorited('tianjin');
+                    if (f) {
+                        btn.classList.add('favorited');
+                        btn.querySelector('.fav-icon').textContent = '❤️';
+                        btn.childNodes[btn.childNodes.length-1].textContent = ' 已收藏';
+                    }
+                } catch(e) {}
+            }
+        }, 500);
+    })();
+    async function toggleFav(name, country, slug, icon) {
+        if (typeof Auth === 'undefined') { alert('请先登录'); return; }
+        if (!Auth.isLoggedIn()) { Auth.showLogin(); return; }
+        var btn = document.getElementById('favBtn');
+        btn.disabled = true;
+        try {
+            if (btn.classList.contains('favorited')) {
+                var f = await Auth.isFavorited(slug);
+                if (f) await Auth.removeFavorite(f.id);
+                btn.classList.remove('favorited');
+                btn.querySelector('.fav-icon').textContent = '🤍';
+                btn.childNodes[btn.childNodes.length-1].textContent = ' 收藏';
+            } else {
+                await Auth.addFavorite(name, country, slug, icon);
+                btn.classList.add('favorited');
+                btn.querySelector('.fav-icon').textContent = '❤️';
+                btn.childNodes[btn.childNodes.length-1].textContent = ' 已收藏';
+            }
+        } catch(e) { alert(e.message); }
+        btn.disabled = false;
+    }
+    </script>
+
+    <button class="back-to-top visible" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+    <script>
+        document.getElementById('hamburger').addEventListener('click',function(){this.classList.toggle('active');document.getElementById('navMenu').classList.toggle('active');});
+        window.addEventListener('scroll',function(){document.querySelector('.back-to-top').classList.toggle('visible',window.scrollY>600);});
+    </script>
+    <div class="page-transition-overlay active" id="pageTransitionOverlay"></div>
+    <script>
+        window.addEventListener("DOMContentLoaded",function(){setTimeout(function(){document.getElementById("pageTransitionOverlay").classList.remove("active");},60);});
+        document.addEventListener("click",function(e){
+            var link=e.target.closest("a");if(!link||!link.href)return;
+            var url=new URL(link.href,location.origin);
+            if(url.origin!==location.origin)return;
+            if(url.pathname===location.pathname&&url.hash)return;
+            if(url.pathname===location.pathname&&!url.hash)return;
+            if(link.target==="_blank")return;
+            if(link.hasAttribute("download"))return;
+            if(e.ctrlKey||e.metaKey)return;
+            e.preventDefault();
+            document.getElementById("pageTransitionOverlay").classList.add("active");
+            setTimeout(function(){location.href=link.href;},300);
+        });
+    </script>
+    <script>
+        (function(){
+            var toggle=document.getElementById("themeToggle");
+            function g(){return localStorage.getItem("theme")||"light";}
+            function s(t){document.documentElement.setAttribute("data-theme",t);localStorage.setItem("theme",t);if(toggle)toggle.textContent=t==="dark"?"☀️":"🌙";}
+            s(g());
+            if(toggle)toggle.addEventListener("click",function(){s(g()==="dark"?"light":"dark");});
+        })();
+    </script>
+<script src="../auth.js"></script>
+</body></html>
